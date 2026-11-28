@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اختلاف بازده اوراق آمریکا | US02Y − US10Y</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<header><span class="brand">رصد بازده</span><a href="https://fred.stlouisfed.org/series/DGS2" target="_blank" rel="noopener">داده‌های FRED ↗</a></header>
+<section class="intro"><p class="eyebrow">بازار اوراق خزانه‌داری آمریکا</p><h1>فاصلهٔ کوتاه‌مدت<br>تا بلندمدت.</h1><p>نمودار بازده دوساله، ده‌ساله و اختلاف آن‌ها با داده‌های روزانهٔ فدرال رزرو.</p></section>
+<section class="metrics" aria-label="آخرین بازده‌ها">
+<article class="primary"><h2>اختلاف دوساله منهای ده‌ساله</h2><strong id="spread" dir="ltr">—</strong><span>واحد پایه · US02Y − US10Y</span></article>
+<article><h2>بازده دوساله</h2><strong id="two" dir="ltr">—</strong><span>درصد · US02Y</span></article>
+<article><h2>بازده ده‌ساله</h2><strong id="ten" dir="ltr">—</strong><span>درصد · US10Y</span></article>
+</section>
+<section class="chart-panel">
+<div class="toolbar"><div class="tabs" role="group" aria-label="نوع نمودار"><button data-mode="spread" aria-pressed="true">اختلاف بازده</button><button data-mode="two" aria-pressed="false">دوساله</button><button data-mode="ten" aria-pressed="false">ده‌ساله</button></div><select id="range" aria-label="بازهٔ زمانی"><option value="3">سه ماه</option><option value="12" selected>یک سال</option><option value="36">سه سال</option><option value="all">همهٔ داده‌ها</option></select></div>
+<div class="chart-heading"><h2 id="chart-title">اختلاف بازده</h2><span id="unit">واحد پایه</span></div>
+<p id="status" role="status">در حال دریافت داده‌ها…</p>
+<div id="chart" tabindex="0" aria-label="نمودار تعاملی بازده"><svg id="plot" viewBox="0 0 1000 380" role="img" aria-labelledby="chart-title"></svg><output id="tooltip" hidden></output></div>
+<div class="chart-footer"><span id="observation">آخرین مشاهده —</span><button id="refresh">تازه‌سازی</button></div>
+</section>
+<footer><p>اختلاف بازده برابر است با بازده دوساله منهای ده‌ساله، ضرب‌در ۱۰۰. هر واحد درصد برابر با ۱۰۰ واحد پایه است.</p><p>منبع، سری‌های DGS2 و DGS10 از FRED است. داده‌ها روزانه منتشر می‌شوند و در تعطیلات یا تا زمان انتشار مشاهدهٔ جدید، آخرین مقدار موجود نمایش داده می‌شود.</p><div class="links"><a href="https://www.tradingview.com/chart/?symbol=TVC%3AUS02Y" target="_blank" rel="noopener">نمودار آنلاین دوساله</a><a href="https://www.tradingview.com/chart/?symbol=TVC%3AUS10Y" target="_blank" rel="noopener">نمودار آنلاین ده‌ساله</a></div></footer>
+</main>
+</body></html>
